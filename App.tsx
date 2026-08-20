@@ -37,7 +37,7 @@ const App: React.FC = () => {
 
       <div className="fixed bottom-6 right-4 sm:right-6 flex flex-col gap-3 z-40 items-center">
         <a 
-          href="https://wa.me/5511972247142" 
+          href="https://wa.me/5511996280320" 
           target="_blank" 
           rel="noopener noreferrer"
           className="bg-green-500 text-white w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition-all group active:scale-90"
