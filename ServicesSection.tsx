@@ -4,7 +4,7 @@ import { SERVICE_CATEGORIES, WHATSAPP_LINK } from '../constants';
 
 export const ServicesSection: React.FC = () => {
   const getWhatsAppMessage = (categoryTitle: string) => {
-    const baseUrl = "https://wa.me/5511972247142";
+    const baseUrl = "https://wa.me/5511996280320";
     const message = encodeURIComponent(`Olá! Vi o site da Agyl Informática e gostaria de solicitar um orçamento para: ${categoryTitle}`);
     return `${baseUrl}?text=${message}`;
   };
