@@ -41,7 +41,7 @@ export const Header: React.FC = () => {
             <a href="#servicos" onClick={(e) => handleScroll(e, 'servicos')} className="text-gray-600 hover:text-blue-500 font-medium transition-colors">Serviços</a>
             <a href="#contato" onClick={(e) => handleScroll(e, 'contato')} className="text-gray-600 hover:text-blue-500 font-medium transition-colors">Contato</a>
             <a 
-              href="https://wa.me/5511972247142" 
+              href="https://wa.me/5511996280320" 
               target="_blank"
               rel="noopener noreferrer"
               className="bg-blue-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-600 transition-all shadow-md active:scale-95 flex items-center gap-2"
@@ -70,7 +70,7 @@ export const Header: React.FC = () => {
           <a href="#servicos" onClick={(e) => handleScroll(e, 'servicos')} className="block text-lg text-gray-700 font-medium py-2 border-b border-gray-50">Serviços</a>
           <a href="#contato" onClick={(e) => handleScroll(e, 'contato')} className="block text-lg text-gray-700 font-medium py-2 border-b border-gray-50">Contato</a>
           <a 
-            href="https://wa.me/5511972247142" 
+            href="https://wa.me/5511996280320" 
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 bg-blue-500 text-white text-center px-6 py-4 rounded-xl font-bold text-lg shadow-lg active:scale-95 transition-transform"
