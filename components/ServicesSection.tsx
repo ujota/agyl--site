@@ -3,7 +3,7 @@ import { SERVICE_CATEGORIES, LOCATION_FOCUS } from '../constants';
 
 export const ServicesSection: React.FC = () => {
   const getWhatsAppMessage = (categoryTitle: string) => {
-    const baseUrl = "https://wa.me/5511972247142";
+    const baseUrl = "https://wa.me/5511996280320";
     const message = encodeURIComponent(`Olá! Vi o site da Agyl Informática e gostaria de um orçamento sem compromisso para: ${categoryTitle}. Sou de Embu-Guaçu/região.`);
     return `${baseUrl}?text=${message}`;
   };
