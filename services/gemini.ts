@@ -18,7 +18,7 @@ export const askAgylAI = async (message: string) => {
           - Formatação, Limpeza e Upgrades.
           
           Localização: Embu-Guaçu - SP (atendemos a domicílio na região).
-          Contato: (11) 97224-7142
+          Contato: (11) 99628-0320
           
           Diretrizes de Resposta:
           1. Seja direto, amigável e focado em resolver.
@@ -33,6 +33,6 @@ export const askAgylAI = async (message: string) => {
     return response.text;
   } catch (error) {
     console.error("Erro no Agyl-Bot:", error);
-    return "Olá! Sou o técnico da Agyl. Para uma resposta imediata sobre o seu problema em Embu-Guaçu, me chama agora no WhatsApp: (11) 97224-7142!";
+    return "Olá! Sou o técnico da Agyl. Para uma resposta imediata sobre o seu problema em Embu-Guaçu, me chama agora no WhatsApp: (11) 99628-0320!";
   }
 };
