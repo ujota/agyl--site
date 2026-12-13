@@ -14,7 +14,7 @@ export const ContactSection: React.FC = () => {
 
             <div className="space-y-4 md:space-y-6">
               <a 
-                href="https://wa.me/5511972247142" 
+                href="https://wa.me/5511996280320" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex flex-col sm:flex-row items-center lg:items-start gap-4 p-5 rounded-2xl border border-gray-100 hover:bg-green-50 hover:border-green-200 transition-all text-center sm:text-left group"
@@ -54,7 +54,7 @@ export const ContactSection: React.FC = () => {
             <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">Mande uma mensagem rápida</h3>
             <form className="space-y-4" onSubmit={(e) => {
               e.preventDefault();
-              window.open(`https://wa.me/5511972247142?text=Olá, me chamo um cliente do site e gostaria de saber mais sobre suporte técnico em Embu-Guaçu.`, '_blank');
+              window.open(`https://wa.me/5511996280320?text=Olá, me chamo um cliente do site e gostaria de saber mais sobre suporte técnico em Embu-Guaçu.`, '_blank');
             }}>
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">Seu Nome</label>
