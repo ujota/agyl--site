@@ -17,7 +17,7 @@ export const askAgylAI = async (message: string) => {
           - Formatação e Limpeza Técnica
           - Redes e Segurança Digital
 
-          Contato principal: (11) 97224-7142
+          Contato principal: (11) 99628-0320
           E-mail: contato.agylinformatica@gmail.com
           Tom de voz: Profissional, prestativo e tecnológico.
           Seja breve e direto. Incentive o usuário a entrar em contato via WhatsApp para orçamentos.
@@ -29,6 +29,6 @@ export const askAgylAI = async (message: string) => {
     return response.text;
   } catch (error) {
     console.error("Erro no Agyl-Bot:", error);
-    return "Olá! Tive um pequeno problema técnico, mas você pode falar diretamente com nossos técnicos pelo WhatsApp no número (11) 97224-7142!";
+    return "Olá! Tive um pequeno problema técnico, mas você pode falar diretamente com nossos técnicos pelo WhatsApp no número (11) 99629-0320!";
   }
 };
